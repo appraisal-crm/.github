@@ -80,7 +80,7 @@ help: ## Show this help message
 # ------------------------------------------------------------------------------
 
 up start: infra-up bootstrap-keycloak backend-up frontend-env frontend-up ## Start entire system
-	@$(MAKE) urls
+	@$(MAKE) -f "$(MAKEFILE_DIR)/Makefile" urls
 	@echo "$(GREEN)$(BOLD)✓ Entire project is up and running!$(RESET)"
 
 down stop: frontend-down backend-down infra-down ## Stop entire system
